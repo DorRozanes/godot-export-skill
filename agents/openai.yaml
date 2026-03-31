@@ -1,0 +1,7 @@
+interface:
+  display_name: "Godot Export Packaging"
+  short_description: "Reproducible Godot export setup and troubleshooting."
+  default_prompt: "Use $godot-export-packaging to prepare and troubleshoot Godot exports for Windows, Android, or iOS."
+
+policy:
+  allow_implicit_invocation: true
